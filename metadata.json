@@ -1,0 +1,6 @@
+{
+  "name": "GeoZoo AR",
+  "description": "An educational Augmented Reality space for children to scan simulated markers, hear animal sounds, review habitats, and track interactive quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
